@@ -1,0 +1,25 @@
+{
+  "term": "Biastack",
+  "definition": "The compounding effect when multiple cognitive biases operate simultaneously, amplifying deviations from rational choice beyond the additive impact of individual biases. The phenomenon describes systematic interactions where one bias reinforces another, creating multiplicative rather than additive effects on decision-making errors.",
+  "etymology": "Compound noun: \"bias\" (systematic deviation from rationality) + \"stack\" (layered accumulation). The construction evokes the technical metaphor of \"stacking\" effects, common in programming and systems thinking, applied to cognitive phenomena.",
+  "field": "Behavioral Economics",
+  "subfields": [
+    "Behavioral Economics",
+    "Decision Science",
+    "Neuroeconomics"
+  ],
+  "jel_codes": [
+    "C91",
+    "D91"
+  ],
+  "synonyms": [
+    "stacked bias intensity"
+  ],
+  "related_concepts": [
+    "Bias interaction effects",
+    "Cognitive distortion accumulation",
+    "Behavioral decision error"
+  ],
+  "first_usage": "2026",
+  "status": "emerging"
+}
